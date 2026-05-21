@@ -1,0 +1,36 @@
+# Full-Stack Web Development Capstone Project
+
+This project is a production-ready full-stack web application developed as a capstone project to demonstrate modern web development practices.
+
+## Features
+- Modular and scalable frontend architecture
+- Client-side routing for seamless page navigation
+- Responsive and user-friendly UI design
+- Optimized assets for better performance
+- Minified CSS and JavaScript for faster loading
+- Efficient image optimization techniques
+- Dynamic content rendering and state management
+- Cross-device compatibility and responsiveness
+- Live deployment on a modern hosting platform
+- Clean and maintainable project structure
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- REST APIs
+- Vercel / Netlify / Render
+
+## Concepts Implemented
+- Frontend Architecture
+- Client-Side Routing
+- Performance Optimization
+- Deployment Workflow
+- Responsive Web Design
+- Modular Code Structure
+
+## Outcome
+The project demonstrates professional-grade web development skills by delivering a fully optimized, live, and production-ready application with seamless user experience and scalable architecture.
+
+## Author
+Abishek S
